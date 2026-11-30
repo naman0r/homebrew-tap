@@ -33,3 +33,12 @@ jobs:
           path: |
             *.bottle.tar.gz
             *.bottle.json
+  burrow:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Use this checkout as the tap
+        run: brew tap naman0r/tap "$GITHUB_WORKSPACE"
+      - run: brew style naman0r/tap/burrow
+      - run: brew install --build-from-source naman0r/tap/burrow
+      - run: brew test naman0r/tap/burrow
