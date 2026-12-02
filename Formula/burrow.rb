@@ -1,8 +1,8 @@
 class Burrow < Formula
   desc "Turn recurring code review findings into rules your coding agents follow"
   homepage "https://burrow-reviews.vercel.app"
-  url "https://github.com/naman0r/burrow/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "414aa68ca5edfb1df34c1a3f5ead1f0f1025577aa4c81cf359303e355e5754ec"
+  url "https://github.com/naman0r/burrow/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "ec76a71f78719d6b4add1d103273eb9e8460fafe993999d5f6788853c9d2693a"
   license "MIT"
 
   depends_on "node"
